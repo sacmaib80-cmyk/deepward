@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 703 606"
+  class="dwLogo" role="img" aria-label="deepward"
+  data-desc-x="257" data-desc-w="703" data-rule-y="200" data-desc-end="586"
+  fill="none" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2">
+  <!-- เส้นระดับถนน: วิ่งพ้นขอบทั้งสองข้าง = พื้นดินไม่ได้จบที่คำ -->
+  <path class="dwRule" d="M -40 200 H 743" stroke-width="8"/>
+  <g stroke-width="22">
+    <path class="dwGlyph" d="M 71 71 V 189"/>
+    <path class="dwGlyph" d="M 71 111 H 41 A 16 16 0 0 0 25 127 V 173 A 16 16 0 0 0 41 189 H 71"/>
+    <path class="dwGlyph" d="M 105 150 H 147"/>
+    <path class="dwGlyph" d="M 147 150 V 127 A 16 16 0 0 0 131 111 H 121 A 16 16 0 0 0 105 127 V 173 A 16 16 0 0 0 121 189 H 134"/>
+    <path class="dwGlyph" d="M 181 150 H 223"/>
+    <path class="dwGlyph" d="M 223 150 V 127 A 16 16 0 0 0 207 111 H 197 A 16 16 0 0 0 181 127 V 173 A 16 16 0 0 0 197 189 H 210"/>
+    <path class="dwGlyph" d="M 257 100 V 189"/>
+    <path class="dwGlyph" d="M 257 111 H 287 A 16 16 0 0 1 303 127 V 173 A 16 16 0 0 1 287 189 H 257"/>
+    <path class="dwGlyph" d="M 337 100 L 359 189 H 371 L 388 130 L 405 189 H 417 L 439 100"/>
+    <path class="dwGlyph" d="M 517 111 V 189"/>
+    <path class="dwGlyph" d="M 517 111 H 491 A 16 16 0 0 0 475 127 V 173 A 16 16 0 0 0 491 189 H 517"/>
+    <path class="dwGlyph" d="M 553 100 V 189"/>
+    <path class="dwGlyph" d="M 553 133 A 22 22 0 0 1 575 111 H 589"/>
+    <path class="dwGlyph" d="M 678 71 V 189"/>
+    <path class="dwGlyph" d="M 678 111 H 648 A 16 16 0 0 0 632 127 V 173 A 16 16 0 0 0 648 189 H 678"/>
+  </g>
+  <!-- หางตัว p ทะลุเส้นถนนลงไป จบด้วยตะขอ -->
+  <path class="dwDesc" d="M 257 196 V 560 q 0 26 26 26"
+        stroke-width="14" stroke-linecap="butt"/>
+</svg>

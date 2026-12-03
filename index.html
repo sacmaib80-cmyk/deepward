@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEEPWARD — the city that was built over</title>
+<meta name="description" content="Marrow adds a floor every year. Everything under the light line stops being counted.">
+<meta name="theme-color" content="#101619">
+<meta property="og:title" content="DEEPWARD">
+<meta property="og:description" content="Every year the city adds a floor. Every year, something is left below.">
+<meta property="og:image" content="media/hero-poster.jpg">
+<link rel="icon" href="svg/mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="media/hero-poster.jpg">
+<link rel="preload" as="font" type="font/woff2" href="fonts/GrenzeGotisch-500-lat.woff2" crossorigin>
+<link rel="stylesheet" href="fonts/_faces.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+
+<div id="lampPool" aria-hidden="true"></div>
+<div id="lamp" data-svg="svg/cursor.svg" aria-hidden="true"></div>
+
+
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header id="top">
+  <a class="brand" href="#rim" data-svg="svg/logo.svg" aria-label="deepward"></a>
+  <span class="spacer"></span>
+  <button class="btn btn--ghost langBtn" type="button" data-lang-toggle
+          data-i18n="nav.lang" data-i18n-aria="nav.langAria">ไทย</button>
+  <a class="btn btnTop" href="#floor">
+    <span class="btnArt" data-svg="svg/btn-plate.svg"></span>
+    <span data-i18n="nav.cta">Wallpapers</span>
+  </a>
+</header>
+
+
+<div id="rail" aria-hidden="true">
+  <span class="line"></span><span class="fill"></span>
+  <span class="tick" style="top:0%"></span><span class="tick" style="top:13.3%"></span>
+  <span class="tick" style="top:33.3%"></span><span class="tick" style="top:53.3%"></span>
+  <span class="tick" style="top:77.8%"></span><span class="tick" style="top:100%"></span>
+  <span class="read"><b id="railM" class="num">-0 ม.</b><span id="railFl" class="num">FL 000</span><span id="railYr" class="num">ปี 1046</span></span>
+</div>
+
+<main id="scroller">
+
+  
+  <section class="stratum" id="rim" data-depth="0">
+    <div id="heroMedia">
+      <img id="heroPoster" src="media/hero-poster.jpg" alt="" data-par="0.06" fetchpriority="high">
+      <video id="heroVideo" muted loop playsinline preload="none" poster="media/hero-poster.jpg" aria-hidden="true">
+        <source src="media/hero.webm" type="video/webm">
+        <source src="media/hero.mp4" type="video/mp4">
+      </video>
+      <img id="heroLedge" src="layers/L0-rim-ledge.png" alt="" data-par="0.30">
+      <div id="heroDust" class="dust"></div>
+    </div>
+    <div class="wrap heroCopy">
+      <p class="label rv" data-i18n="rim.eyebrow">MARROW · YEAR 1046 · RIM</p>
+      <h1 class="rv rv-d1"><span class="heroLogo" data-svg="svg/logo.svg"></span><span class="sr">deepward</span></h1>
+      <p class="heroTag rv rv-d2" data-i18n-html="rim.tag"></p>
+      <div class="heroCta rv rv-d3">
+        <a class="btn" href="#download">
+          <span class="btnArt" data-svg="svg/btn-plate.svg"></span>
+          <span data-i18n="rim.cta">Get the 4K wallpaper pack</span>
+        </a>
+        <a class="btn btn--ghost" href="#premise">
+          <span class="btnArt" data-svg="svg/btn-steel.svg"></span>
+          <span data-i18n="rim.cta2">Go down</span>
+        </a>
+      </div>
+    </div>
+    <p class="label scrollHint" data-i18n="rim.scroll">scroll to descend</p>
+  </section>
+
+  
+  <section class="stratum tight" id="premise" data-depth="60">
+    <div class="wrap prem">
+      <h2 class="rv" data-i18n="pre.h">The city never sank.</h2>
+      
+      <div class="lightLine rv rv-d1" aria-hidden="true">
+        <span class="llRule"></span><span class="llTag" data-i18n="pre.line"></span>
+      </div>
+      <h2 class="prem-sub rv rv-d2" data-i18n="pre.sub">It was built over.</h2>
+      <p class="lead rv rv-d3" data-i18n="pre.body"></p>
+    </div>
+  </section>
+
+  
+  <section class="stratum" id="market" data-depth="120">
+    <div class="plate"><img src="art/s1-market.jpg" alt="" data-par="0.14"></div>
+    <div class="wrap col">
+      <p class="label rv" data-i18n="mkt.label"></p>
+      <h3 class="rv rv-d1" data-i18n="mkt.h"></h3>
+      <p class="lead rv rv-d2" data-i18n="mkt.body"></p>
+    </div>
+  </section>
+
+  
+  <section class="stratum" id="cast" data-depth="300">
+    <div class="plate"><img src="art/s2-rope.jpg" alt="" data-par="0.11"></div>
+    <div class="wrap">
+      <p class="label rv" data-i18n="cast.label"></p>
+      <h3 class="rv rv-d1" data-i18n="cast.h"></h3>
+      <p class="lead rv rv-d2" data-i18n="cast.body"></p>
+      <ul class="cast" id="castList">
+        <li class="castCard rv" data-hit tabindex="0">
+          <div class="castPic"><img src="art/cast-1.jpg" alt="" loading="lazy"></div>
+          <p class="castName" data-i18n="cast.1.n"></p>
+          <p class="label castRole" data-i18n="cast.1.r"></p>
+          <p class="castBody" data-i18n="cast.1.b"></p>
+          <p class="label castAt"><span data-i18n="cast.range"></span> <b class="num">0 → −900 m</b></p>
+        </li>
+        <li class="castCard rv rv-d1" data-hit tabindex="0">
+          <div class="castPic"><img src="art/cast-2.jpg" alt="" loading="lazy"></div>
+          <p class="castName" data-i18n="cast.2.n"></p>
+          <p class="label castRole" data-i18n="cast.2.r"></p>
+          <p class="castBody" data-i18n="cast.2.b"></p>
+          <p class="label castAt"><span data-i18n="cast.at"></span> <b class="num">−300 m</b></p>
+        </li>
+        <li class="castCard rv rv-d2" data-hit tabindex="0">
+          <div class="castPic"><img src="art/cast-3.jpg" alt="" loading="lazy"></div>
+          <p class="castName" data-i18n="cast.3.n"></p>
+          <p class="label castRole" data-i18n="cast.3.r"></p>
+          <p class="castBody" data-i18n="cast.3.b"></p>
+          <p class="label castAt"><span data-i18n="cast.at"></span> <b class="num">0 m</b></p>
+        </li>
+        <li class="castCard rv rv-d3" data-hit tabindex="0">
+          <div class="castPic"><img src="art/cast-4.jpg" alt="" loading="lazy"></div>
+          <p class="castName" data-i18n="cast.4.n"></p>
+          <p class="label castRole" data-i18n="cast.4.r"></p>
+          <p class="castBody" data-i18n="cast.4.b"></p>
+          <p class="label castAt"><span data-i18n="cast.at"></span> <b class="num">−480 m</b></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="stratum" id="works" data-depth="480">
+    <div class="plate"><img src="art/s3-furnace.jpg" alt="" data-par="0.17"></div>
+    <div class="wrap col">
+      <p class="label rv" data-i18n="wrk.label"></p>
+      <h3 class="rv rv-d1" data-i18n="wrk.h"></h3>
+      <ol class="works">
+        <li class="rv"><span class="num wkN">01</span><h4 data-i18n="wrk.1.h"></h4><p data-i18n="wrk.1.b"></p></li>
+        <li class="rv rv-d1"><span class="num wkN">02</span><h4 data-i18n="wrk.2.h"></h4><p data-i18n="wrk.2.b"></p></li>
+        <li class="rv rv-d2"><span class="num wkN">03</span><h4 data-i18n="wrk.3.h"></h4><p data-i18n="wrk.3.b"></p></li>
+        <li class="rv rv-d3"><span class="num wkN">04</span><h4 data-i18n="wrk.4.h"></h4><p data-i18n="wrk.4.b"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  
+  <section class="stratum" id="sealed" data-depth="700">
+    <div class="plate"><img src="art/s4-sealed.jpg" alt="" data-par="0.09"></div>
+    <div class="wrap col narrow">
+      <p class="label rv" data-i18n="seal.label"></p>
+      <h3 class="rv rv-d1" data-i18n="seal.h"></h3>
+      <p class="lead rv rv-d2" data-i18n="seal.body"></p>
+    </div>
+  </section>
+
+  
+  <section class="stratum" id="floor" data-depth="900">
+    <div class="plate"><img src="art/s5-floor.jpg" alt="" data-par="0.13"></div>
+    <div class="wrap">
+      <p class="label rv" data-i18n="flr.label"></p>
+      <h3 class="rv rv-d1" data-i18n="flr.h"></h3>
+      <p class="lead rv rv-d2" data-i18n="flr.body"></p>
+
+      <div class="dl rv rv-d3" id="download">
+        <div class="dlMain">
+          <h4 data-i18n="flr.dlH"></h4>
+          <p data-i18n="flr.dlBody"></p>
+          <a class="btn dlBtn" id="dlBtn" href="media/deepward-wallpapers.zip" download>
+            <span class="btnArt" data-svg="svg/btn-plate.svg"></span>
+            <span data-i18n="flr.dlBtn">Download wallpaper pack</span>
+          </a>
+          <p class="label dlMeta" id="dlMeta"></p>
+        </div>
+        <div class="dlSide">
+          <p class="label" data-i18n="flr.comingH"></p>
+          <p class="coming" data-i18n="flr.coming"></p>
+          <p class="label specH" data-i18n="flr.specH"></p>
+          <table class="spec num">
+            <thead><tr><th></th><th data-i18n="spec.min"></th><th data-i18n="spec.rec"></th></tr></thead>
+            <tbody>
+              <tr><th data-i18n="spec.os"></th><td>Windows 10 64-bit</td><td>Windows 11 64-bit</td></tr>
+              <tr><th data-i18n="spec.cpu"></th><td>i5-8400 / R5 2600</td><td>i5-12600 / R5 7600</td></tr>
+              <tr><th data-i18n="spec.gpu"></th><td>GTX 1060 6GB</td><td>RTX 3060 Ti</td></tr>
+              <tr><th data-i18n="spec.ram"></th><td>8 GB</td><td>16 GB</td></tr>
+              <tr><th data-i18n="spec.hdd"></th><td>40 GB SSD</td><td>40 GB NVMe</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="foot">
+  <div class="wrap">
+    <span class="footMark" data-svg="svg/mark.svg" aria-hidden="true"></span>
+    <p class="label" data-i18n="ft.spec"></p>
+    <p class="label" data-i18n="ft.ai"></p>
+    <p class="label" data-i18n="ft.built"></p>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!-- ปุ่มหลัก = แผ่นป้ายชอล์กที่ถูกยึดด้วยหมุดสองข้าง
+     preserveAspectRatio="none" -> ทุกรูปทรงต้องรอดจากการยืดไม่เท่ากันสองแกน
+     จึงใช้ได้แต่สี่เหลี่ยม/มุมตัด/เส้นแนวนอน  ห้ามมีวงกลม (จะกลายเป็นวงรีเบี้ยว)
+     นิ่งสนิทตอนพัก · กด = สลักปลด: เส้นเชือกตึงพาด + ประกายกระแทกที่หมุดสองข้าง -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 54" preserveAspectRatio="none" class="btnPlate" aria-hidden="true">
+  <!-- แผ่น มุมตัดเฉียง = แผ่นโลหะที่ถูกเจียร ไม่ใช่ปุ่มมนแบบ UI kit -->
+  <path class="bpFace" d="M9 0 H311 L320 9 V45 L311 54 H9 L0 45 V9 Z" fill="#D7E36B"/>
+  <!-- ขอบบนรับแสง / ขอบล่างจม -->
+  <path class="bpTop" d="M9 1.6 H311 L317.4 8 H2.6 Z" fill="#EEF4A8"/>
+  <path class="bpBot" d="M2.6 46.4 H317.4 L311 52.4 H9 Z" fill="#A9B647"/>
+  <!-- แผ่นยึดสองข้าง -->
+  <rect class="bpAnchor" x="12" y="17" width="10" height="20" fill="#8E9A38"/>
+  <rect class="bpAnchor" x="298" y="17" width="10" height="20" fill="#8E9A38"/>
+  <rect x="15" y="23" width="4" height="8" fill="#6E7A24"/>
+  <rect x="301" y="23" width="4" height="8" fill="#6E7A24"/>
+  <!-- เส้นเชือกตึง: ซ่อนตอนพัก ตอนกดจะยืดจากซ้ายไปขวา -->
+  <rect class="bpTension" x="22" y="26" width="276" height="2" fill="#6E7A24"/>
+  <!-- ประกายกระแทกที่หมุด -->
+  <g class="bpHits">
+    <rect class="bpHit bpHitL" x="13" y="25" width="8" height="4" fill="#FFFDE6"/>
+    <rect class="bpHit bpHitR" x="299" y="25" width="8" height="4" fill="#FFFDE6"/>
+  </g>
+</svg>

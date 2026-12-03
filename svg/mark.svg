@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="dwMark" role="img" aria-label="deepward"
+  fill="none" stroke-linecap="butt">
+  <path class="dwRule" d="M 4 24 H 60" stroke-width="4"/>
+  <path class="dwDesc" d="M 26 8 V 50 q 0 8 8 8" stroke-width="7"/>
+</svg>

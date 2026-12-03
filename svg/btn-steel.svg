@@ -1,0 +1,10 @@
+<!-- ปุ่มรอง = เหล็กเปล่า ไม่มีป้ายชอล์ก
+     ตัวตน: มันคือ "ของที่ยังไม่ถูกมาร์ก" -> ไม่มีสีชอล์กเลยจนกว่าจะโดนกด
+     กด = ขอบซ้ายขวาเรืองเป็นชอล์กแวบเดียว (เหมือนขีดมาร์กลงไป) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 54" preserveAspectRatio="none" class="btnSteel" aria-hidden="true">
+  <path class="bsFace" d="M9 0 H311 L320 9 V45 L311 54 H9 L0 45 V9 Z" fill="none"
+        stroke="#5C6A70" stroke-width="2"/>
+  <path class="bsTop" d="M11 2 H309" stroke="#8A98A0" stroke-width="1.4" fill="none" opacity=".55"/>
+  <rect class="bsMarkL" x="1" y="14" width="2.6" height="26" fill="#D7E36B" opacity="0"/>
+  <rect class="bsMarkR" x="316.4" y="14" width="2.6" height="26" fill="#D7E36B" opacity="0"/>
+</svg>

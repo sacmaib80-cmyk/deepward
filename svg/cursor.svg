@@ -1,0 +1,29 @@
+<!-- เคอร์เซอร์ = ตะเกียงมือของผู้ลงร่อง
+     hotspot อยู่ที่ยอดหูหิ้ว (22,5) -> ตะเกียง "ห้อย" จากปลายนิ้ว ไม่ใช่ลอยกลางเคอร์เซอร์
+     ทุกส่วนที่ขยับมี transform-box:fill-box ใน theme.css (กฎเดิมจาก SakuraQ)
+     ห้ามใช้เป็นของตกแต่ง: มันคือของที่บอกว่าแสงเป็นทรัพยากรในเกมนี้ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 58" class="lampSvg" aria-hidden="true">
+  <!-- หูหิ้ว -->
+  <path class="lpBail" d="M13 17 A9 9 0 0 1 31 17" fill="none" stroke="#8C7A55" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- ฝาบน -->
+  <path class="lpCap" d="M12.5 17 H31.5 l1.6 4.2 H10.9 Z" fill="#6E5F44"/>
+  <!-- ตัวเรือน (ทองเหลืองหมอง) -->
+  <path class="lpBody" d="M11 21.4 H33 l2.6 21.6 H8.4 Z" fill="#4A4232"/>
+  <!-- กระจกครอบ + ไส้ไฟ -->
+  <path class="lpLens" d="M14.2 23.6 H29.8 l1.7 17.2 H12.5 Z" fill="#D7E36B"/>
+  <path class="lpWick" d="M20.4 27.6 h3.2 l.9 9.6 h-5 Z" fill="#FFFDE6"/>
+  <!-- ฐาน -->
+  <path class="lpBase" d="M7.4 43 H36.6 v3.4 H7.4 Z" fill="#6E5F44"/>
+  <!-- ห่วงเกี่ยว: โผล่เฉพาะตอนอยู่เหนือของที่กดได้ -->
+  <path class="lpHook" d="M31.4 9.6 a6.4 6.4 0 1 1 -0.1 8.6" fill="none"
+        stroke="#D7E36B" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- ประกายตอนกด -->
+  <g class="lpSparks">
+    <rect class="lpSpark lpSpark1" x="21" y="30" width="2.2" height="2.2" fill="#FFFDE6"/>
+    <rect class="lpSpark lpSpark2" x="21" y="30" width="2.2" height="2.2" fill="#D7E36B"/>
+    <rect class="lpSpark lpSpark3" x="21" y="30" width="1.8" height="1.8" fill="#FFFDE6"/>
+    <rect class="lpSpark lpSpark4" x="21" y="30" width="1.8" height="1.8" fill="#D7E36B"/>
+    <rect class="lpSpark lpSpark5" x="21" y="30" width="1.4" height="1.4" fill="#FFFDE6"/>
+    <rect class="lpSpark lpSpark6" x="21" y="30" width="1.4" height="1.4" fill="#D7E36B"/>
+  </g>
+</svg>
